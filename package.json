@@ -2,8 +2,10 @@
   "name": "ledgervest",
   "version": "1.0.0",
   "description": "",
-   "workspaces": ["web"],
-   "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "private": true,
   "scripts": {
     "dev": "cd web && next dev",
     "build": "cd web && npx prisma generate && next build",
@@ -38,7 +40,7 @@
     "fake-indexeddb": "^6.0.1",
     "hardhat": "^2.22.19",
     "hardhat-gas-reporter": "^1.0.10",
-    "next": "15.3.3",
+    "next": "15.3.8",
     "postcss": "^8.5.3",
     "prisma": "^6.9.0",
     "solidity-coverage": "^0.8.14",
